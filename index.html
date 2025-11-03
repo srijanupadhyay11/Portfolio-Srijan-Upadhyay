@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Srijan Upadhyay | Portfolio</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #0d0d0d;
+      }
+      .text-neon-green {
+        color: #00ff85;
+      }
+      .bg-neon-green {
+        background-color: #00ff85;
+      }
+      .hover\:text-vivid-pink:hover {
+        color: #ff0099;
+      }
+      .hover\:bg-electric-blue:hover {
+        background-color: #1e90ff;
+      }
+      .border-dark-gray {
+        border-color: #444444;
+      }
+
+      @keyframes loop-scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+      }
+      .animate-loop-scr {
+      animation: loop-scroll 20s  linear infinite;
+      }
+      .scrolling-container {
+      display: flex;
+      width: max-content;
+      }
+      .animate-loop-scr:hover {
+      animation-play-state: paused;
+     }
+     
+    </style>
+  </head>
+  <body>
+    <section id="home">
+      <nav class="bg-[#0d0d0d] border-b border-[#444444] shadow-md h-[100px]">
+        <div
+          class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 h-[100px]"
+        >
+          <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <span
+              class="text-2xl font-bold bg-gradient-to-r from-[#00FF85] to-[#1E90FF] bg-clip-text text-transparent text-[40px]"
+            >
+              Portfolio
+            </span>
+          </a>
+          <button
+            data-collapse-toggle="navbar-default"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+            aria-controls="navbar-default"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Open main menu</span>
+            <svg
+              class="w-5 h-5"
+              aria-hidden="true"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 17 14"
+            >
+              <path
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M1 1h15M1 7h15M1 13h15"
+              />
+            </svg>
+          </button>
+          <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+            <ul
+              class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-700 rounded-lg bg-[#0d0d0d] md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-[#0d0d0d]"
+            >
+              <li>
+                <a
+                  href="#home"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                  aria-current="page"
+                >
+                  <i class="fa-solid fa-home mr-2"></i>
+                  Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                >
+                  <i class="fa-solid fa-user mr-2"></i>
+                  About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#skills"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                >
+                  <i class="fa-solid fa-code"></i>
+                  Skills</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#projects"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                >
+                  <i class="fa-regular fa-folder-open mr-2"></i>
+                  Projects</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#experience"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                >
+                  <i class="fa-solid fa-laptop-code mr-2"></i>
+                  Experience</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#education"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                >
+                  <i class="fa-solid fa-graduation-cap mr-2"></i>
+                  Education</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="block py-2 px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+                >
+                  <i class="fa-regular fa-address-card mr-2"></i>
+                  Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+    <section
+      id="intro"
+      class="text-white body-font bg-white/10 backdrop-blur-md rounded-2xl shadow-2xl mx-6 my-10 p-8 border border-white/20 relative overflow-hidden">
+      <div
+        class="container mx-6 flex px-5 py-24 md:flex-row flex-col items-center"
+      >
+        <div
+          class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center"
+        >
+          <h1
+            class="title-font sm:text-4xl text-3xl mb-4 font-medium text-white"
+          >
+            Hello, I’m
+          </h1>
+          <h1
+            class="text-2xl font-bold bg-gradient-to-r from-[#B13BFF] to-[#FF0099] bg-clip-text text-transparent text-[40px] h-[60px]"
+          >
+            Srijan Upadhyay.
+          </h1>
+          <p class="mb-8 leading-relaxed text-white">
+            I’m passionate about building digital solutions that solve real
+            problems and create meaningful experiences. My skills in web
+            development, design, and AI-driven applications help me turn ideas
+            into impactful projects, and I’m always eager to learn and push my
+            limits.
+          </p>
+          <div class="flex justify-center">
+            <button
+              class="inline-flex text-[#0D0D0D] bg-gradient-to-r from-[#B13BFF] to-[#FF0099] border-0 py-2 px-6 focus:outline-none hover:bg-electric-blue hover:text-white rounded-full text-lg font-semibold transition-all duration-300"
+            >
+              Download CV
+            </button>
+            
+           
+          </div>
+          <div class="inline-flex justify-around space-x-6 ml-8 mt-6">
+            <a
+              href="https://www.linkedin.com/in/srijan-upadhyay-6a0430306"
+              class="block py-auto px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+            >
+              <i class="fa-brands fa-linkedin fa-2xl"></i>
+            </a> 
+
+            <a
+              href="https://github.com/srijanupadhyay11"
+              class="block py-auto px-3 text-white rounded-sm md:p-0 transition-colors duration-300 hover:text-vivid-pink"
+            >
+              <i class="fa-brands fa-github fa-2xl"></i>
+            </a> 
+          </div>
+        </div>
+        <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 flex justify-center">
+          <div
+            class="w-72 h-72 p-0.5 rounded-full bg-gradient-to-r from-[#B13BFF] to-[#FF0099] shadow-2xl shadow-[#B13BFF]/50"
+          >
+            <div
+              class="w-full h-full rounded-full flex items-center justify-center bg-[#0D0D0D]"
+            >
+              <img
+                class="object-cover object-center w-[256px] h-[256px] rounded-full"
+                src="https://i.ibb.co/CstTqfns/profile-pic-pflo.jpg"
+                alt="portrait of Srijan Upadhyay"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="text-white body-font  py-24">
+  <div class="container mx-auto px-6">
+    
+    <!-- Section Title -->
+    <div class="flex flex-col text-center w-full mb-20">
+      <h1 class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-lime-300 via-emerald-400 to-teal-500 bg-clip-text text-transparent">
+        About Me
+      </h1>
+      <div class="w-24 h-1 mx-auto mt-4 bg-gradient-to-r from-[#00FF85] to-[#1E90FF] rounded-full"></div>
+    </div>
+
+    <!-- About + Latest Work -->
+    <div class="flex flex-col md:flex-row items-center md:items-start justify-between md:space-x-12 space-y-12 md:space-y-0">
+
+      <!-- Left Column -->
+      <div class="md:w-1/2 md:pr-8 md:border-r border-gray-700">
+        <h2 class="text-3xl md:text-4xl font-semibold bg-gradient-to-r from-[#00FF85] to-[#1E90FF] bg-clip-text text-transparent mb-6">
+          The Mind Behind the Craft
+        </h2>
+
+        <p class="leading-relaxed text-gray-300">
+          I’m a second-year Computer Science student passionate about leveraging technology to solve real-world problems. 
+          My journey in software development is fueled by curiosity and a deep passion for creating meaningful, user-focused digital experiences.
+          <br/><br/>
+          I love exploring the intersection of AI, design, and software engineering, where logic meets creativity. 
+          Whether I’m developing personal projects like Wallet Wizard, contributing to open-source initiatives, or collaborating on hackathon ideas, 
+          I strive to turn ideas into impactful, well-crafted solutions.
+          <br/><br/>
+          Beyond code, I enjoy mentoring fellow students, learning about software architecture, and experimenting with photography. 
+          For me, every project is an opportunity to learn, innovate, and build something that truly matters.
+        </p>
+
+        <a href="#projects" 
+           class="inline-flex items-center mt-8 text-gray-900 bg-gradient-to-r from-[#00FF85] to-[#1E90FF] py-2 px-5 rounded-md font-bold 
+                  hover:from-pink-500 hover:to-red-500 hover:text-white transition-all duration-300 transform hover:scale-105">
+          View Projects
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+               class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Right Column -->
+      <div class="md:w-1/2 md:pl-8">
+        <h1 class="text-4xl font-semibold bg-gradient-to-r from-[#00FF85] to-[#1E90FF] bg-clip-text text-transparent mb-20">
+          Upcoming Project
+        </h1>
+
+        <div class="relative mx-auto border-gray-800 bg-gray-800 border-[16px] rounded-t-xl h-[172px] max-w-[301px] md:h-[294px] md:max-w-[512px] shadow-[0_0_30px_#00ff85aa]  transition-all duration-500">
+          <div class="rounded-xl overflow-hidden h-[140px] md:h-[262px]">
+            <img src="https://flowbite.s3.amazonaws.com/docs/device-mockups/screen-image-imac-dark.png" 
+                 class="h-[140px] md:h-[262px] w-full rounded-xl" alt="Latest Project Preview">
+          </div>
+        </div>
+
+        <div class="relative mx-auto bg-gray-900 rounded-b-xl h-[24px] max-w-[301px] md:h-[42px] md:max-w-[512px]"></div>
+        <div class="relative mx-auto bg-gray-800 rounded-b-xl h-[55px] max-w-[83px] md:h-[95px] md:max-w-[142px]"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section id="skills" class="overflow-hidden"> 
+    <h1 class="text-center font-extrabold bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-600 bg-clip-text text-transparent text-[50px] h-[80px]">Skills And Technology</h1>
+    <div class="scrolling-container flex w-max animate-loop-scr text-white text-[40px] h-[60px]">
+        
+        <div class="scrolling-row flex space-x-8 shrink-0 w-full text-5xl">
+            <i class="fab fa-cuttlefish" title="C"></i>
+            <i class="fab fa-java" title="Java"></i>
+            <i class="fab fa-python" title="Python"></i>
+            <i class="fab fa-html5" title="HTML"></i>
+            <i class="fab fa-css3-alt" title="CSS"></i>
+            <i class="fas fa-terminal" title="Tailwind CSS"></i> 
+            <i class="fas fa-database" title="SQL"></i>
+            <i class="fab fa-react" title="React JS"></i>
+            <i class="fab fa-js" title="JavaScript"></i>
+        </div>
+        
+        <div class="scrolling-row flex space-x-8 shrink-0 w-full text-5xl aria-hidden">
+           <i class="fab fa-cuttlefish" title="C"></i>
+           <i class="fab fa-java" title="Java"></i>
+           <i class="fab fa-python" title="Python"></i>
+           <i class="fab fa-html5" title="HTML"></i>
+           <i class="fab fa-css3-alt" title="CSS"></i>
+           <i class="fas fa-terminal" title="Tailwind CSS"></i> 
+           <i class="fas fa-database" title="SQL"></i>
+           <i class="fab fa-react" title="React JS"></i>
+           <i class="fab fa-js" title="JavaScript"></i>
+        </div>
+    </section>
+    <section id="skills2" class="flex justify-center rounded-2xl">
+      <div class="flex justify-around border-[#444444] text-white w-full max-w-4xl">  
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/XxqsqzkM/image.png" alt="Tailwind CSS Logo" class="w-20 h-20">
+            <h2 class="text-center mt-2">Tailwind CSS</h2>
+        </div>
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/DDMsj4K0/image.png" class="w-20 h-20" alt="Python Logo">
+            <h2 class="text-center mt-2">Python</h2>
+        </div>
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/TMsc7F01/image.png" class="w-20 h-20" alt="HTML Logo">
+            <h2 class="text-center mt-2">Html</h2>
+        </div>
+        
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/y10JGTr/image.png" class="w-20 h-20" alt="CSS Logo">
+            <h2 class="text-center mt-2">CSS</h2>
+        </div> 
+      </div>
+    </section>
+    <section id="skills2" class="flex justify-center rounded-2xl my-10">
+      <div class="flex justify-around border-[#444444] text-white w-full max-w-4xl">  
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/4wHbQ3cm/image.png" alt="Tailwind CSS Logo" class="w-20 h-20">
+            <h2 class="text-center mt-2">JavaScript</h2>
+        </div>
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/wxcfX6c/image.png" class="w-20 h-20" alt="Python Logo">
+            <h2 class="text-center mt-2">SQL</h2>
+        </div>
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/sJ3vT118/image.png" class="w-20 h-20" alt="HTML Logo">
+            <h2 class="text-center mt-2">Java</h2>
+        </div>
+        
+        <div class="w-40 p-4 backdrop-blur-md border-2 border-[#444444] flex flex-col items-center">
+            <img src="https://i.ibb.co/7tKksk63/image.png" class="w-20 h-20" alt="CSS Logo">
+            <h2 class="text-center mt-2">C/C++</h2>
+        </div> 
+      </div>
+    </section>
+    <section id="projects" class="text-gray-400 bg-[#0D0D0D] body-font">
+      <h1 class="text-center font-extrabold bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 bg-clip-text text-transparent text-[50px] h-[80px]">
+        Projects
+      </h1>
+      <div class="container px-5 py-24 mx-auto">
+        <div class="flex flex-wrap -m-4">
+          <div class="p-4 md:w-1/3">
+            <div class="h-full border-2 border-gray-800 rounded-lg overflow-hidden">
+              <img class="lg:h-48 md:h-36 w-full object-cover object-center" src="https://i.ibb.co/5WW96jHQ/image.png" alt="blog">
+              <div class="p-6">
+                <h2 class="tracking-widest text-xs title-font font-medium text-gray-500 mb-1">Web development(frontend)</h2>
+                <h1 class="text-lg font-medium bg-clip-text text-transparent bg-gradient-to-r from-[#00FF85] to-[#1E90FF] mb-3">Captured Silence</h1>
+                <p class="leading-relaxed mb-3">Capture Silence is a frontend web project that emphasizes minimalism and calm design. It provides a clean, distraction-free interface that encourages users to pause, reflect, and appreciate simplicity. Built with modern web technologies, it focuses on smooth animations, responsive layouts, and an aesthetically balanced user experience.</p>
+                <div class="flex items-center flex-wrap justify-around">
+                  <a href="https://capturedsilence.netlify.app" class="text-[#00CED1]  inline-flex items-center md:mb-2 lg:mb-0">Demo
+                  </a>
+                  <a href="https://github.com/srijanupadhyay11/Captured-Silence-" class="text-[#00CED1]  inline-flex items-center md:mb-2 lg:mb-0">Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 md:w-1/3">
+            <div class="h-full border-2 border-gray-800 rounded-lg overflow-hidden">
+              <img  class="lg:h-48 md:h-36 w-full object-cover object-center" src="https://i.ibb.co/xK5V921G/image.png" alt="blog">
+              <div class="p-6">
+                <h2 class="tracking-widest text-xs title-font font-medium text-gray-500 mb-1">Full Stack Web-Application</h2>
+                <h1 class="text-lg font-medium bg-clip-text text-transparent bg-gradient-to-r from-[#00FF85] to-[#1E90FF] mb-3">Lok Bandhu</h1>
+                <p class="leading-relaxed mb-3">Lok Bandhu is a crowdsourced civic issue reporting and resolution platform designed to bridge the gap between citizens and local authorities. The platform enables users to report civic problems—such as potholes, garbage collection, streetlight failures, or water leakage—using location-tagged submissions, images, and descriptions.</p>
+                <div class="flex items-center flex-wrap justify-around">
+                  <a href="https://lok-bandhu.netlify.app/" class="text-[#00CED1]  inline-flex items-center md:mb-2 lg:mb-0">Demo
+                  </a>
+                  <a href="https://github.com/srijanupadhyay11/Lok-Bandhu" class="text-[#00CED1]  inline-flex items-center md:mb-2 lg:mb-0">Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 md:w-1/3">
+            <div class="h-full border-2 border-gray-800 rounded-lg overflow-hidden">
+              <img class="lg:h-48 md:h-36 w-full object-cover object-center" src="https://i.ibb.co/mC0Q6Wvx/image.png" alt="blog">
+              <div class="p-6">
+                <h2 class="tracking-widest text-xs title-font font-medium text-gray-500 mb-1">Full Stack App</h2>
+                <h1 class="text-lg font-medium bg-clip-text text-transparent bg-gradient-to-r from-[#00FF85] to-[#1E90FF] mb-3">Geopolitics AI</h1>
+                <p class="leading-relaxed mb-3">Geopolitics AI is an AI-powered analysis and forecasting platform that interprets global political, economic, and social developments to deliver strategic insights and data-driven predictions. It leverages natural language processing and machine learning to analyze real-time news, policy updates, and international events.</p>
+                <div class="flex items-center flex-wrap justify-around ">
+                  <a href="https://geopolitics-ai.netlify.app/" class="text-[#00CED1]  inline-flex items-center md:mb-2 lg:mb-0">Demo
+                  </a>
+                  <a href="https://github.com/srijanupadhyay11/GeopolitcsAI" class="text-[#00CED1]  inline-flex items-center md:mb-2 lg:mb-0">Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="py-12 md:py-20 bg-[#0d0d0d] text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1
+          class="text-center font-extrabold bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent text-5xl md:text-6xl mb-12"
+        >
+          Experience & Certifications
+        </h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <!-- LEFT SIDE — EXPERIENCE -->
+          <div class="md:pr-10">
+            <ol class="border-l border-gray-600 space-y-12 pl-10">
+              <!-- Smart India Hackathon -->
+              <li class="relative">
+                <span
+                  class="absolute flex items-center justify-center w-8 h-8 bg-purple-100 rounded-full -left-4 ring-8 ring-[#0d0d0d]"
+                >
+                  <i class="fa-solid fa-calendar text-purple-600"></i>
+                </span>
+                <div class="ml-6">
+                  <h3
+                    class="flex items-center mb-1 text-xl font-semibold text-white"
+                  >
+                    Smart India Hackathon
+                    <span
+                      class="bg-purple-800 text-xs font-semibold text-white px-2 py-1 rounded-full ml-3"
+                      >LATEST</span
+                    >
+                  </h3>
+                  <p class="text-gray-400 mb-2">
+                    Participated on September 10th, 2025
+                  </p>
+                  <p class="text-gray-300 mb-3">
+                    Developed a civic issue reporting and resolution platform with
+                    crowdsourced data, AI-driven categorization, and government
+                    integration.
+                  </p>
+                  <a
+                    href="https://lok-bandhu.netlify.app/"
+                    class="inline-flex items-center px-4 py-2 text-sm font-medium text-white 
+                    bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 
+                    rounded-md hover:opacity-90 transition"
+                  >
+                    <i class="fa-solid fa-eye mr-2"></i> View Details
+                  </a>
+                </div>
+              </li>
+
+              <!-- GEOPOLITICS AI -->
+              <li class="relative">
+                <span
+                  class="absolute flex items-center justify-center w-8 h-8 bg-purple-100 rounded-full -left-4 ring-8 ring-[#0d0d0d]"
+                >
+                  <i class="fa-solid fa-briefcase text-purple-600"></i>
+                </span>
+                <div class="ml-6">
+                  <h3 class="text-xl font-semibold text-white">Bolt New Devpost Hackathon</h3>
+                  <p class="text-gray-400 mb-2">9 June 2025 - 30 June 2025</p>
+                  <p class="text-gray-300 mb-3">
+                   Participated in the world's largest hackathon organized by BOLT New on Devpost. An incredible experience of collaboration, innovation, and competing with talented developers from around the globe.
+                    Collaborated with cross-functional teams in an Agile environment, participating in daily standups and sprint planning
+                    Optimized database queries and API endpoints, reducing average response time by 40%
+                  </p>
+                  <a
+                    href="https://geopolitics-ai.netlify.app"
+                    class="inline-flex items-center px-4 py-2 text-sm font-medium text-white 
+                   bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 
+                   rounded-md hover:opacity-90 transition"
+                  >
+                    <i class="fa-solid fa-eye mr-2"></i> View Details
+                  </a>
+                </div>
+              </li> 
+              <li class="relative">
+                <span
+                  class="absolute flex items-center justify-center w-8 h-8 bg-purple-100 rounded-full -left-4 ring-8 ring-[#0d0d0d]"
+                >
+                  <i class="fa-solid fa-camera text-purple-600"></i>
+                </span>
+                <div class="ml-6">
+                  <h3 class="text-xl font-semibold text-white">Walmart USA's Advanced Software Engineering Job Simulation</h3>
+                  <p class="text-gray-400 mb-2">February 2025 - March 2025</p>
+                  <p class="text-gray-300 mb-3">
+                    Developed a novel heap data structure in Java for Walmart’s shipping department, demonstrating strong problem-solving and algorithmic skills.
+                    Designed a UML class diagram for a data processor, accounting for various operating modes and database connections.
+                    Created an entity-relationship diagram for a new database system, ensuring all requirements from Walmart’s pet department were incorporated.
+                  </p>
+                  <a
+                    href="https://www.theforage.com/completion-certificates/prBZoAihniNijyD6d/oX6f9BbCL9kJDJzfg_prBZoAihniNijyD6d_68d5a408dcce0b779a31e7ba_1758833299429_completion_certificate.pdf"
+                    class="inline-flex items-center px-4 py-2 text-sm font-medium text-white 
+                    bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 
+                    rounded-md hover:opacity-90 transition"
+                  >
+                    <i class="fa-solid fa-eye mr-2"></i> View Details
+                  </a>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- RIGHT SIDE — CERTIFICATIONS -->
+          <div>
+            <h2
+              class="text-3xl font-bold text-transparent bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text mb-6"
+            >
+              Certifications
+            </h2>
+
+            <!-- Google Cloud -->
+            <div
+              class="border border-gray-800 rounded-xl p-5 mb-5 bg-[#111111] hover:border-purple-500 transition"
+            >
+              <div class="flex items-center mb-2">
+                <h3 class="text-lg font-semibold text-white">
+                  Oracle Cloud Infrastructure 2025 Generative AI
+                </h3>
+              </div>
+              <p class="text-gray-400 text-sm mb-2">Oracle Cloud Infrastructure</p>
+              <a
+                href="https://brm-certview.oracle.com/ords/certview/ecertificate?ssn=OC7579230&trackId=OCI25GAIOCP&key=c231c1e2ceaaf48e582b85814770d2856af7d96c"
+                class="text-sm text-blue-400 hover:underline inline-flex items-center"
+                >View Credential <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+
+            <!-- Python for Data Science -->
+            <div
+              class="border border-gray-800 rounded-xl p-5 mb-5 bg-[#111111] hover:border-green-500 transition"
+            >
+              <div class="flex items-center mb-2">
+                <h3 class="text-lg font-semibold text-white">
+                  Security Operations Fundamentals
+                </h3>
+              </div>
+              <p class="text-gray-400 text-sm mb-2">Palo Alto Networks</p>
+              <a
+                href="https://paloaltonetworksacademy.net/mod/customcert/view.php?id=606575&downloadown=1"
+                class="text-sm text-blue-400 hover:underline inline-flex items-center"
+                >View Credential <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+
+            <!-- React & Tailwind -->
+            <div
+              class="border border-gray-800 rounded-xl p-5 mb-5 bg-[#111111] hover:border-yellow-500 transition"
+            >
+              <div class="flex items-center mb-2">
+                <h3 class="text-lg font-semibold text-white">
+                  Cybersecurity Foundation
+                </h3>
+              </div>
+              <p class="text-gray-400 text-sm mb-2">Palo Alto Networks</p>
+              <a
+                href="https://paloaltonetworksacademy.net/mod/customcert/view.php?id=606448&downloadown=1"
+                class="text-sm text-blue-400 hover:underline inline-flex items-center"
+                >View Credential <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+
+            <div
+              class="border border-gray-800 rounded-xl p-5 mb-5 bg-[#111111] hover:border-purple-500 transition"
+            >
+              <div class="flex items-center mb-2">
+                <h3 class="text-lg font-semibold text-white">
+                   Network Security Fundamentals
+                </h3>
+              </div>
+              <p class="text-gray-400 text-sm mb-2">Palo Alto Networks</p>
+              <a
+                href="https://paloaltonetworksacademy.net/mod/customcert/view.php?id=606693&downloadown=1"
+                class="text-sm text-blue-400 hover:underline inline-flex items-center"
+                >View Credential <i class="fa-solid fa-arrow-right ml-1"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Education -->
+   <section id="education" class="text-gray-200 body-font">
+    <div class="flex flex-col text-center w-full mt-20">
+        <h1 class="text-center font-extrabold bg-gradient-to-r from-[#00FF85] to-[#1E90FF] bg-clip-text text-transparent text-5xl md:text-6xl mb-12">Education & Qualifications</h1>
+        </div>
+  <div class="container px-5 py-16 mx-auto flex flex-col space-y-12">
+
+    <!-- College -->
+    <div class="lg:w-4/6 mx-auto">
+      <div class="flex flex-col sm:flex-row items-center">
+        <div class="sm:w-1/3 text-center sm:pr-8 sm:py-6">
+          <div class="w-24 h-24 rounded-full inline-flex items-center justify-center bg-white overflow-hidden border border-gray-300 shadow-md">
+            <img src="https://www.glbitm.org/Uploads/image/846imguf_LogoGLBajaj.jpg" alt="College Logo" class="w-full h-full object-contain scale-105" />
+          </div>
+          <div class="flex flex-col items-center text-center justify-center mt-4">
+            <h2 class="font-semibold title-font text-lg text-white">G.L Bajaj Institute of Technology and Management</h2>
+            <div class="w-10 h-1 bg-indigo-500 rounded mt-2 mb-3"></div>
+            <p class="text-base text-gray-400 leading-relaxed">B.Tech in Computer Science<br>2024 - Present</p>
+          </div>
+        </div>
+        <div class="sm:w-2/3 sm:pl-8 sm:border-l border-gray-700 mt-6 sm:mt-0 text-center sm:text-left">
+          <p class="leading-relaxed text-lg text-gray-400">
+            Building a strong foundation in computer science with a passion for full-stack development and AI-driven applications. 
+            I enjoy turning ideas into impactful digital solutions through teamwork, research, and continuous learning.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- School -->
+    <div class="lg:w-4/6 mx-auto">
+      <div class="flex flex-col sm:flex-row items-center">
+        <div class="sm:w-1/3 text-center sm:pr-8 sm:py-6">
+          <div class="w-24 h-24 rounded-full inline-flex items-center justify-center bg-white overflow-hidden border border-gray-300 shadow-md">
+            <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/St_Karen%27s_Logo.png" alt="School Logo" class="w-[90%] h-[90%] object-contain" />
+          </div>
+          <div class="flex flex-col items-center text-center justify-center mt-4">
+            <h2 class="font-semibold title-font text-lg text-white">St. Karen's High School</h2>
+            <div class="w-10 h-1 bg-indigo-500 rounded mt-2 mb-3"></div>
+            <p class="text-base text-gray-400 leading-relaxed">Senior Secondary (Class XII)<br>2011 - 2024</p>
+          </div>
+        </div>
+        <div class="sm:w-2/3 sm:pl-8 sm:border-l border-gray-700 mt-6 sm:mt-0 text-center sm:text-left">
+          <p class="leading-relaxed text-lg text-gray-400">
+            Focused on Physics, Chemistry, and Mathematics with a strong inclination toward problem-solving and technology.
+            Developed analytical thinking and curiosity that laid the foundation for my journey into computer science and engineering.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="contact" class="text-gray-400 body-font">
+  <div class="container px-5 py-20 mx-auto">
+    <div class="text-center mb-12">
+      <h1 class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 mb-4">
+        I’d Love to Hear From You
+      </h1>
+      <p class="text-gray-400 max-w-2xl mx-auto">
+        Whether it’s a project, partnership, or just a hello, I’m all ears.
+      </p>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-center gap-10">
+      <!-- Left: Contact Info -->
+      <div class="md:w-1/2 bg-[#111111] rounded-2xl p-8 border border-gray-800 shadow-lg hover:shadow-[0_0_15px_#fb7185]/20 transition-all">
+        <h2 class="text-2xl font-semibold text-white mb-6">Let’s Connect</h2>
+        <p class="text-gray-400 mb-8">
+          Feel free to reach out through any of the channels below. I’m always excited to collaborate, discuss ideas, or just chat tech.
+        </p>
+
+        <div class="space-y-5">
+          <div class="flex items-center space-x-4">
+            <div class="p-3 bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl">
+              <i class="fa-regular fa-envelope text-white w-6 h-6 text-center"></i>
+            </div>
+            <div>
+              <h3 class="font-medium text-white">Email</h3>
+              <p class="text-gray-300">srijanupadhyay2005@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-4">
+            <div class="p-3 bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl">
+              <i class="fa-solid fa-phone text-white w-6 h-6 text-center"></i>
+            </div>
+            <div>
+              <h3 class="font-medium text-white">Phone</h3>
+              <p class="text-gray-300">+91 6207151007</p>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-4">
+            <div class="p-3 bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl">
+              <i class="fa-solid fa-location-dot w-6 h-6 text-center text-white"></i>
+            </div>
+            <div>
+              <h3 class="font-medium text-white">Location</h3>
+              <p class="text-gray-300">Delhi NCR</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="mt-8">
+          <h3 class="font-medium text-white mb-4">Follow Me</h3>
+          <div class="flex space-x-4">
+            <a href="https://github.com/srijanupadhyay11" class="p-3 bg-[#0a0a0a] border border-gray-700 hover:bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl transition-all">
+              <i class="fab fa-github text-white text-xl"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/srijan-upadhyay-6a0430306" class="p-3 bg-[#0a0a0a] border border-gray-700 hover:bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl transition-all">
+              <i class="fab fa-linkedin-in text-white text-xl"></i>
+            </a>
+            <a href="https://www.instagram.com/srijan__upadhyay?igsh=MWpvaGJqNTR5ZjZkZA==" class="p-3 bg-[#0a0a0a] border border-gray-700 hover:bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl transition-all">
+              <i class="fab fa-instagram text-white text-xl"></i>
+            </a>
+            <a href="https://x.com/Srijan__334?t=ffneivkm8vUvn8sB0kQLPw&s=09" class="p-3 bg-[#0a0a0a] border border-gray-700 hover:bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 rounded-xl transition-all">
+              <i class="fab fa-x-twitter text-white text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Message Form -->
+      <div class="md:w-1/2 bg-[#111111] rounded-2xl p-8 border border-gray-800 shadow-lg hover:shadow-[0_0_15px_#fb7185]/20 transition-all">
+        <h2 class="text-2xl font-semibold text-white mb-6">Send a Message</h2>
+
+        <form class="space-y-5">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input type="text" placeholder="Your Name" class="bg-[#0a0a0a] border border-gray-800 rounded-lg p-3 text-gray-200 focus:ring-2 focus:ring-pink-500 outline-none w-full" />
+            <input type="email" placeholder="Your Email" class="bg-[#0a0a0a] border border-gray-800 rounded-lg p-3 text-gray-200 focus:ring-2 focus:ring-pink-500 outline-none w-full" />
+          </div>
+
+          <input type="text" placeholder="Subject" class="bg-[#0a0a0a] border border-gray-800 rounded-lg p-3 text-gray-200 focus:ring-2 focus:ring-pink-500 outline-none w-full" />
+          
+          <textarea rows="5" placeholder="Tell me about your project..." class="bg-[#0a0a0a] border border-gray-800 rounded-lg p-3 text-gray-200 focus:ring-2 focus:ring-pink-500 outline-none w-full"></textarea>
+
+          <button class="w-full py-3 rounded-lg bg-gradient-to-r from-orange-400 via-pink-500 to-red-500 text-white font-medium hover:opacity-90 transition-all">
+            <i class="fa-regular fa-paper-plane mr-2"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="bg-black text-gray-400 py-10 border-t border-gray-800">
+  <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0">
+    
+    <!-- Left: Branding -->
+    <div class="text-center md:text-left">
+      <h2 class="text-2xl font-bold bg-gradient-to-r from-pink-500 via-red-500 to-orange-400 bg-clip-text text-transparent">
+        Srijan Upadhyay
+      </h2>
+      <p class="text-sm mt-1 text-gray-400">Crafting Code, Creating Impact</p>
+    </div>
+
+    <!-- Center: Navigation -->
+    <div class="flex space-x-6 text-sm">
+      <a href="#about" class="relative group transition">
+        <span class="group-hover:text-pink-500 transition-colors duration-300">About</span>
+        <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-500 group-hover:w-full transition-all duration-300"></span>
+      </a>
+      <a href="#projects" class="relative group transition">
+        <span class="group-hover:text-pink-500 transition-colors duration-300">Projects</span>
+        <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-500 group-hover:w-full transition-all duration-300"></span>
+      </a>
+      <a href="#education" class="relative group transition">
+        <span class="group-hover:text-pink-500 transition-colors duration-300">Education</span>
+        <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-500 group-hover:w-full transition-all duration-300"></span>
+      </a>
+      <a href="#contact" class="relative group transition">
+        <span class="group-hover:text-pink-500 transition-colors duration-300">Contact</span>
+        <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-500 group-hover:w-full transition-all duration-300"></span>
+      </a>
+    </div>
+
+    <!-- Right: Social Icons -->
+    <div class="flex space-x-5">
+      <a href="https://github.com/srijanupadhyay11" class="text-gray-400 hover:text-pink-500 transition transform hover:scale-110 hover:drop-shadow-[0_0_10px_rgba(236,72,153,0.7)]">
+        <i class="fab fa-github text-xl"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/srijan-upadhyay-6a0430306" class="text-gray-400 hover:text-pink-500 transition transform hover:scale-110 hover:drop-shadow-[0_0_10px_rgba(236,72,153,0.7)]">
+        <i class="fab fa-linkedin text-xl"></i>
+      </a>
+      <a href="https://x.com/Srijan__334?t=ffneivkm8vUvn8sB0kQLPw&s=09" class="text-gray-400 hover:text-pink-500 transition transform hover:scale-110 hover:drop-shadow-[0_0_10px_rgba(236,72,153,0.7)]">
+        <i class="fab fa-x-twitter text-xl"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Bottom Line -->
+  <div class="mt-8 text-center text-sm text-gray-500">
+    © 2025 <span class="bg-gradient-to-r from-pink-500 via-red-500 to-orange-400 bg-clip-text text-transparent font-semibold">Srijan Upadhyay</span>. All rights reserved.
+  </div>
+</footer>
+  </body>
+</html>
+ 
